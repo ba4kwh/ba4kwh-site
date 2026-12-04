@@ -1,6 +1,6 @@
 # BA4KWH · 王景堃的业余无线电日志
 
-呼号 **BA4KWH** 的个人主页，站点域名为 **[ba4kwh.co](https://ba4kwh.co)**。内容围绕山东济宁、短波、SSTV、QSL 卡片与 ARISS 空间通信展开。
+呼号 **BA4KWH** 的个人主页，站点域名为 **[ba4kwh.co](https://ba4kwh.co)**。内容围绕山东济宁、VHF/UHF、SSTV、QSL 卡片与 ARISS 空间通信展开。
 
 纯 HTML / CSS / JavaScript，无构建步骤、无外部字体、无第三方脚本与追踪请求，下载后即可部署。
 
@@ -19,8 +19,8 @@ python -m http.server 8000
 
 ## 页面结构
 
-- **Hero** — BA4KWH 呼号、SSTV 接收面板、QTH / GRID / CQ / ITU 信息与 ARISS 奖状入口
-- **Operator** — 王景堃的操作员简介、信息卡与 HF / SSTV / Space 三个兴趣方向
+- **Hero** — BA4KWH 呼号、70cm 接收面板、QTH / GRID / CQ / ITU 信息与 ARISS 奖状入口
+- **Operator** — 王景堃的操作员简介、信息卡与 VHF/UHF / SSTV / Space 三个兴趣方向
 - **Station** — 台站照片与设备清单：QYT KT-8900D、Kenwood TM-471A、宝锋 UV-5R、Lite-On 电源
 - **Logbook** — `log/` 下的通联日志：20 条 FM 通联的表格与手写原页，含灯箱
 - **From Space** — ARISS SSTV Series 35 与 No. 351354 奖状的完整记录
@@ -38,6 +38,8 @@ ba4kwh-site/
 ├─ 404.html                   # 404 页面
 ├─ assets/
 │  ├─ style.css               # 全部样式、主题与响应式
+│  ├─ cute.css                # 暖色圆角视觉层（后加载覆盖）
+│  ├─ mascot.svg              # 小电台吉祥物
 │  ├─ main.js                 # 主题、时间、菜单、灯箱、复制等交互
 │  ├─ qsl-787.webp            # QSL 001（波音 787）
 │  ├─ qsl-sunset.webp         # QSL 002（黄昏设计稿）
@@ -84,6 +86,7 @@ ba4kwh-site/
 - QSL 卡片与 ARISS 奖状的大图灯箱
 - 电波日志归档页、文章页与 RSS 2.0 订阅
 - 通联日志页：数据表格 + 手写原页灯箱
+- 暖色圆角视觉层与小电台吉祥物（`assets/cute.css`）
 - 一键复制呼号，附成功 / 失败提示
 - 山东济宁时间（Asia/Shanghai）自动更新
 - 语义化 HTML、跳过导航链接、键盘焦点样式、`prefers-reduced-motion` 支持
@@ -101,7 +104,7 @@ ba4kwh-site/
    QTH 使用“山东 · 济宁”；GRID 使用 `OM85HJ`，这是按济宁坐标计算的六位网格。第二张 QSL 设计稿上写的是 `OM85P`，且地名为“某省 · 某市”留白，因此页面把它标注为 **QTH DRAFT**，没有把草稿地名当作真实 QTH。若你的实际网格不同，请全文搜索 `OM85HJ` 并统一替换。
 
 3. **个人简介**
-   About 中的“短波、SSTV 图像传输”和三个兴趣方向依据现有图片与奖状撰写。可以替换为你的实际设备、常驻频段、操作模式与业余无线电经历。
+   About 中的“VHF/UHF、SSTV 图像传输”和三个兴趣方向依据现有图片与奖状撰写。可以替换为你的实际设备、常驻频段、操作模式与业余无线电经历。
 
 4. **联系方式**
    页面公开了邮箱 `ba4kwh@163.com`（`mailto:` 链接），并保留 QRZ 页面：

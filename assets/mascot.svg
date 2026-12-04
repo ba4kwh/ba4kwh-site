@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="BA4KWH 的小电台吉祥物">
+  <g fill="none" stroke="#332b27" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 70V40"/>
+    <path d="M46 78 36 46 66 62Z" fill="#f9c9b6"/>
+    <path d="M154 78 164 46 134 62Z" fill="#f9c9b6"/>
+    <rect x="32" y="70" width="136" height="98" rx="30" fill="#f9c9b6"/>
+    <rect x="46" y="86" width="108" height="58" rx="19" fill="#fff8ee" stroke-width="4"/>
+    <path d="M88 122q12 12 24 0" stroke-width="5"/>
+    <path d="M66 168v16M134 168v16" stroke-width="7"/>
+  </g>
+  <circle cx="100" cy="34" r="9" fill="#f2705b" stroke="#332b27" stroke-width="5"/>
+  <circle cx="76" cy="112" r="7" fill="#332b27"/>
+  <circle cx="124" cy="112" r="7" fill="#332b27"/>
+  <circle cx="61" cy="126" r="6" fill="#f7b5c4" opacity="0.85"/>
+  <circle cx="139" cy="126" r="6" fill="#f7b5c4" opacity="0.85"/>
+  <circle cx="58" cy="152" r="7" fill="#f6d186" stroke="#332b27" stroke-width="3"/>
+  <circle cx="142" cy="152" r="7" fill="#8fd6b4" stroke="#332b27" stroke-width="3"/>
+  <path d="M30 42l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#f6d186" stroke="#332b27" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M172 96l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#f7b5c4" stroke="#332b27" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>
