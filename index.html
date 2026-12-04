@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BA4KWH — 王景堃的业余无线电日志</title>
+  <meta name="description" content="BA4KWH，王景堃的业余无线电个人主页。来自山东济宁，记录短波、SSTV、QSL 卡片与来自国际空间站的声音。">
+  <meta name="author" content="王景堃 BA4KWH">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0a131b" id="theme-color">
+  <meta name="application-name" content="BA4KWH">
+  <meta name="apple-mobile-web-app-title" content="BA4KWH">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://ba4kwh.co/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ba4kwh.co/">
+  <meta property="og:site_name" content="BA4KWH">
+  <meta property="og:title" content="BA4KWH — 王景堃的业余无线电日志">
+  <meta property="og:description" content="把电波，写成一张张卡片。来自山东济宁的业余无线电日志。">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://ba4kwh.co/assets/og-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BA4KWH 个人主页首屏，深色电台面板、呼号与来自国际空间站的 SSTV 奖状">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BA4KWH — 王景堃的业余无线电日志">
+  <meta name="twitter:description" content="把电波，写成一张张卡片。来自山东济宁的业余无线电日志。">
+  <meta name="twitter:image" content="https://ba4kwh.co/assets/og-cover.jpg">
+  <meta name="twitter:image:alt" content="BA4KWH 个人主页首屏与呼号 BA4KWH">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "王景堃",
+      "alternateName": "BA4KWH",
+      "url": "https://ba4kwh.co/",
+      "email": "ba4kwh@163.com",
+      "description": "业余无线电爱好者，呼号 BA4KWH，来自山东济宁。关注短波、SSTV、QSL 卡片与空间通信。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "济宁",
+        "addressRegion": "山东",
+        "addressCountry": "CN"
+      },
+      "knowsAbout": ["Amateur radio", "SSTV", "QSL", "ARISS"],
+      "sameAs": ["https://www.qrz.com/db/BA4KWH"]
+    }
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      var theme = 'light';
+      try {
+        var saved = localStorage.getItem('ba4kwh-theme');
+        if (saved === 'dark' || saved === 'light') {
+          theme = saved;
+        } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      } catch (error) {}
+      var forced = new URLSearchParams(window.location.search).get('theme');
+      if (forced === 'dark' || forced === 'light') theme = forced;
+      root.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="BA4KWH — 回到顶部">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="1.7" fill="currentColor"/>
+            <path d="M8.2 8.2a5.4 5.4 0 0 0 0 7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-wordmark">BA4KWH<span class="brand-sub">王景堃 · 山东济宁</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="#about" data-nav="about">关于</a>
+        <a href="#station" data-nav="station">台站</a>
+        <a href="#ariss" data-nav="ariss">太空</a>
+        <a href="log/">通联</a>
+        <a href="#qsl" data-nav="qsl">QSL</a>
+        <a href="blog/">博客</a>
+        <a href="#contact" data-nav="contact">联系</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="切换到深色模式" title="切换到深色模式">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <a class="header-cta" href="#contact">
+          <span>交换 QSL</span>
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 12 12 4M5 4h7v7"/>
+          </svg>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="打开菜单">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav aria-label="移动端导航">
+      <a href="#about"><span>01</span>关于<em>Operator</em></a>
+      <a href="#station"><span>02</span>台站<em>Station</em></a>
+      <a href="#ariss"><span>03</span>太空<em>From Space</em></a>
+      <a href="log/"><span>04</span>通联<em>Logbook</em></a>
+      <a href="#qsl"><span>05</span>QSL<em>Gallery</em></a>
+      <a href="blog/"><span>06</span>博客<em>Journal</em></a>
+      <a href="#contact"><span>07</span>联系<em>Contact</em></a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <p>BA4KWH · 山东济宁</p>
+      <p>GRID OM85HJ · <span class="local-time">--:--</span></p>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="hero-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>QRV</span>
+            <span class="status-sep">/</span>
+            <span>QSL WELCOME</span>
+            <span class="status-sep">/</span>
+            <span>2026</span>
+          </p>
+
+          <p class="hero-de">DE</p>
+          <h1 class="hero-call" id="hero-title">BA<span class="call-accent">4</span>KWH</h1>
+          <p class="hero-name">王景堃 <span>WANG JINGKUN · AMATEUR RADIO OPERATOR</span></p>
+
+          <p class="hero-tagline">把电波，<br>写成一张张卡片。</p>
+          <p class="hero-description">
+            这里是 BA4KWH 的业余无线电日志。来自山东济宁，记录短波、SSTV、QSL 卡片，以及那些从国际空间站抵达的声音。
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#ariss">
+              <span>来自太空的记录</span>
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4"/>
+              </svg>
+            </a>
+            <a class="btn btn-ghost" href="#contact">
+              <span>交换 QSL</span>
+              <span class="btn-dot" aria-hidden="true"></span>
+            </a>
+          </div>
+
+          <ul class="hero-meta" aria-label="电台基本信息">
+            <li><span>QTH</span><strong>山东 · 济宁</strong></li>
+            <li><span>GRID</span><strong>OM85HJ</strong></li>
+            <li><span>CQ ZONE</span><strong>24</strong></li>
+            <li><span>ITU ZONE</span><strong>44</strong></li>
+          </ul>
+        </div>
+
+        <div class="hero-panel">
+          <aside class="rx-card" aria-label="BA4KWH 电台面板">
+            <div class="rx-top">
+              <span>STATION / RX</span>
+              <span class="rx-status"><i aria-hidden="true"></i>QRV</span>
+              <span>BA4KWH</span>
+            </div>
+
+            <div class="rx-screen">
+              <div class="rx-screen-head">
+                <span>SSTV CALLING FREQUENCY</span>
+                <span>20M</span>
+              </div>
+              <div class="rx-frequency"><span>14.2300</span><em>MHz</em></div>
+              <div class="rx-mode"><span>MODE</span><strong>SSTV / USB</strong></div>
+
+              <div class="rx-wave" aria-hidden="true">
+                <span style="--h:18%"></span><span style="--h:34%"></span><span style="--h:22%"></span>
+                <span style="--h:56%"></span><span style="--h:41%"></span><span style="--h:72%"></span>
+                <span style="--h:48%"></span><span style="--h:88%"></span><span style="--h:54%"></span>
+                <span style="--h:100%"></span><span style="--h:60%"></span><span style="--h:76%"></span>
+                <span style="--h:44%"></span><span style="--h:82%"></span><span style="--h:52%"></span>
+                <span style="--h:66%"></span><span style="--h:38%"></span><span style="--h:58%"></span>
+                <span style="--h:29%"></span><span style="--h:47%"></span><span style="--h:35%"></span>
+                <span style="--h:62%"></span><span style="--h:43%"></span><span style="--h:73%"></span>
+                <span style="--h:39%"></span><span style="--h:57%"></span><span style="--h:31%"></span>
+                <span style="--h:49%"></span><span style="--h:24%"></span><span style="--h:40%"></span>
+                <span style="--h:20%"></span><span style="--h:30%"></span>
+              </div>
+
+              <div class="rx-scale" aria-hidden="true">
+                <span class="rx-scale-label">14.000</span>
+                <div class="rx-scale-line"><i></i></div>
+                <span class="rx-scale-label">14.350</span>
+              </div>
+            </div>
+
+            <div class="rx-bottom">
+              <div><span>LOCATOR</span><strong>OM85HJ</strong></div>
+              <div><span>QSL</span><strong>WELCOME</strong></div>
+              <div class="rx-73" aria-hidden="true">73</div>
+            </div>
+          </aside>
+
+          <a class="award-chip" href="#ariss">
+            <span class="award-chip-label">ARISS SSTV AWARD</span>
+            <strong>#351354</strong>
+            <span class="award-chip-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <div class="hero-stamp" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <defs>
+                <path id="stamp-path" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/>
+              </defs>
+              <text>
+                <textPath href="#stamp-path" startOffset="0" textLength="280" lengthAdjust="spacing">QSL · BA4KWH · 73 · QSL · BA4KWH · 73 ·</textPath>
+              </text>
+            </svg>
+            <span>✳</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <a class="scroll-cue" href="#about">
+          <span class="scroll-line" aria-hidden="true"></span>
+          <span>向下滚动</span>
+          <span class="scroll-en">SCROLL</span>
+        </a>
+        <p class="hero-foot-code">QTH OM85HJ <span>/</span> 73 DE BA4KWH</p>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-label="呼号与通联信息">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>CQ CQ CQ</span><i>✳</i>
+          <span>DE BA4KWH</span><i>✳</i>
+          <span>QTH OM85HJ</span><i>✳</i>
+          <span>QSL WELCOME</span><i>✳</i>
+          <span>73</span><i>✳</i>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>CQ CQ CQ</span><i>✳</i>
+          <span>DE BA4KWH</span><i>✳</i>
+          <span>QTH OM85HJ</span><i>✳</i>
+          <span>QSL WELCOME</span><i>✳</i>
+          <span>73</span><i>✳</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <p class="section-kicker"><span>01</span> OPERATOR</p>
+          <div class="heading-row">
+            <h2 id="about-title">在噪声里寻找信号，<br>在信号里遇见人。</h2>
+            <p class="section-note">BA4KWH / 王景堃<br>SHANDONG · CHINA</p>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-intro" data-reveal>
+            <p class="about-lead">我是王景堃，呼号 BA4KWH，来自山东济宁。</p>
+            <div class="about-copy">
+              <p>业余无线电吸引我的地方，是它把「等待」重新带回通信里。没有算法推送，也没有已读回执——只有一个频率、一副天线，和某个恰好也在守听的人。</p>
+              <p>我喜欢短波、SSTV 图像传输，也喜欢把每一次通联做成一张 QSL 卡片。2026 年 11 月，我完整接收了 ARISS SSTV Series 35 的 35 幅图像，并获颁 ARISS SSTV Award。</p>
+            </div>
+            <p class="about-quote">“在噪声里寻找信号，<br>在信号里遇见人。”</p>
+            <div class="about-signature">
+              <span>73</span>
+              <p>王景堃<br><em>BA4KWH</em></p>
+            </div>
+          </div>
+
+          <aside class="operator-card" data-reveal aria-label="BA4KWH 操作员信息">
+            <div class="op-top">
+              <span>CHINA / AMATEUR RADIO</span>
+              <span class="op-status"><i aria-hidden="true"></i>QRV</span>
+            </div>
+            <div class="op-call">BA4KWH</div>
+            <p class="op-name">王景堃 <span>WANG JINGKUN</span></p>
+            <div class="op-divider" aria-hidden="true"></div>
+            <dl class="op-facts">
+              <div><dt>QTH</dt><dd>山东 · 济宁</dd></div>
+              <div><dt>GRID</dt><dd>OM85HJ</dd></div>
+              <div><dt>CQ / ITU</dt><dd>24 / 44</dd></div>
+              <div><dt>QSL</dt><dd>欢迎交换</dd></div>
+            </dl>
+            <div class="op-foot">
+              <span class="op-73">73</span>
+              <span class="op-barcode" aria-hidden="true"></span>
+              <span>DE BA4KWH</span>
+            </div>
+          </aside>
+        </div>
+
+        <div class="radio-notes">
+          <article data-reveal>
+            <span class="note-num">01</span>
+            <h3>HF <em>/ 短波</em></h3>
+            <p>守听传播的起伏，在噪声与衰落之间，等一句清晰的 73。</p>
+          </article>
+          <article data-reveal>
+            <span class="note-num">02</span>
+            <h3>SSTV <em>/ 图像</em></h3>
+            <p>慢扫描电视，把看不见的电波，变成一张有噪点的画。</p>
+          </article>
+          <article data-reveal>
+            <span class="note-num">03</span>
+            <h3>SPACE <em>/ 太空</em></h3>
+            <p>追踪卫星过境，接收来自轨道的图像，也收藏来自太空的问候。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Station -->
+    <section class="section station" id="station" aria-labelledby="station-title">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <p class="section-kicker"><span>02</span> STATION</p>
+          <div class="heading-row">
+            <h2 id="station-title">一方桌面，<br>也连着很远的地方。</h2>
+            <p class="section-note">JINING · SHANDONG<br>STATION LOG / 2026.10</p>
+          </div>
+        </div>
+
+        <div class="station-grid">
+          <figure class="station-photo" data-reveal>
+            <button class="station-image" type="button" data-lightbox="assets/station-2026.webp" data-lightbox-alt="BA4KWH 的桌面台站：QYT KT-8900D、Kenwood TM-471A、宝锋 UV-5R 与 Lite-On 电源" data-lightbox-caption="BA4KWH STATION · 济宁 · 2026.10" aria-haspopup="dialog">
+              <img src="assets/station-2026.webp" alt="BA4KWH 的桌面台站：QYT KT-8900D、Kenwood TM-471A、宝锋 UV-5R 与 Lite-On 电源" width="1400" height="1867" loading="lazy" decoding="async">
+              <span class="image-zoom">查看大图 <span aria-hidden="true">↗</span></span>
+            </button>
+            <figcaption>
+              <span>STATION / 2026.10</span>
+              <p>两台车载台、一支手持台，和一只从旧电脑上拆下来的电源。</p>
+            </figcaption>
+          </figure>
+
+          <div class="station-copy" data-reveal>
+            <p class="station-lead">没有单独的电台室，台站就搭在书桌的一角。</p>
+            <p class="station-body">
+              一台 QYT KT-8900D 叠在 Kenwood TM-471A 上，旁边靠着一支宝锋 UV-5R，手咪的卷线垂到抽屉沿。桌角那只 Lite-On 电源，是从旧电脑上拆下来的。
+            </p>
+            <p class="station-body">
+              KT-8900D 是双段，TM-471A 守着 70cm，UV-5R 随身。设备不算新，摆得也谈不上整齐，但每一次开机、每一段守听，都是从这里开始的。
+            </p>
+
+            <dl class="station-facts">
+              <div><dt>RIG 01</dt><dd>QYT KT-8900D</dd></div>
+              <div><dt>RIG 02</dt><dd>KENWOOD TM-471A</dd></div>
+              <div><dt>HANDHELD</dt><dd>BAOFENG UV-5R</dd></div>
+              <div><dt>POWER</dt><dd>LITE-ON ATX</dd></div>
+            </dl>
+
+            <p class="station-note">设备会继续添置与调整，这里先记下 2026 年 10 月的桌面。</p>
+            <a class="text-link" href="log/">查看通联日志 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARISS -->
+    <section class="section ariss" id="ariss" aria-labelledby="ariss-title">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <p class="section-kicker"><span>03</span> FROM SPACE</p>
+          <div class="heading-row">
+            <h2 id="ariss-title">一封来自<br>400 公里外的图像。</h2>
+            <p class="section-note">ARISS SSTV SERIES 35<br>2026.11.09 — 11.16</p>
+          </div>
+        </div>
+
+        <div class="ariss-grid">
+          <div class="ariss-visual" data-reveal>
+            <button class="certificate-card" type="button" data-lightbox="assets/ariss-award.webp" data-lightbox-alt="ARISS SSTV Award 奖状，编号 351354，获得者王景堃 BA4KWH" data-lightbox-caption="ARISS SSTV Award · No. 351354 · 2026.11.09—11.16" aria-haspopup="dialog">
+              <img src="assets/ariss-award.webp" alt="ARISS SSTV Award 奖状，编号 351354，获得者王景堃 BA4KWH" width="1200" height="1697" loading="lazy" decoding="async">
+              <span class="image-zoom">查看奖状 <span aria-hidden="true">↗</span></span>
+            </button>
+            <span class="certificate-caption">CERTIFICATE / 2026 · SPACE MEMORIES</span>
+          </div>
+
+          <div class="ariss-copy" data-reveal>
+            <p class="ariss-date">2026.11.09 — 11.16</p>
+            <h3>35 张来自<br>国际空间站的<br class="mobile-break">SSTV 图像。</h3>
+            <p class="ariss-summary">
+              国际空间站俄罗斯舱段通过业余无线电系统，以 SSTV 模式传回「Space Memories」系列共 35 幅图像。我完整接收了这组图像，并获得 ARISS SSTV Award。
+            </p>
+            <p class="ariss-note">
+              图像里有空间探索的历史，也有 ARISS 与 ISS 的故事。它们从轨道出发，穿过大气层，最后落在我的屏幕上。
+            </p>
+
+            <dl class="ariss-facts">
+              <div><dt>EVENT</dt><dd>ARISS SSTV Series 35</dd></div>
+              <div><dt>AWARD</dt><dd>No. 351354</dd></div>
+              <div><dt>PERIOD</dt><dd>9 — 16 Nov 2026</dd></div>
+              <div><dt>MODE</dt><dd>SSTV / ISS</dd></div>
+              <div><dt>OPERATOR</dt><dd>BA4KWH</dd></div>
+              <div><dt>THEME</dt><dd>Space Memories</dd></div>
+            </dl>
+
+            <blockquote>“声音以图像的形式抵达，<br>像一张从轨道寄来的明信片。”</blockquote>
+
+            <a class="text-link" href="#qsl">看看我的 QSL 卡片 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QSL gallery -->
+    <section class="section qsl" id="qsl" aria-labelledby="qsl-title">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <p class="section-kicker"><span>04</span> QSL GALLERY</p>
+          <div class="heading-row">
+            <h2 id="qsl-title">把天空，<br>寄给远方。</h2>
+            <p class="section-note">自制 QSL 卡片 / 2 张<br>摄影 · 呼号设计 · 73</p>
+          </div>
+        </div>
+
+        <div class="qsl-grid">
+          <figure class="qsl-item qsl-item--wide" data-reveal>
+            <button class="qsl-image" type="button" data-lightbox="assets/qsl-787.webp" data-lightbox-alt="BA4KWH QSL 卡片，中国南方航空波音 787，拍摄于山东济宁" data-lightbox-caption="QSL 001 · BOEING 787 · 济宁，山东 · 2026" aria-haspopup="dialog">
+              <img src="assets/qsl-787.webp" alt="BA4KWH QSL 卡片，中国南方航空波音 787，拍摄于山东济宁" width="1600" height="1081" loading="lazy" decoding="async">
+              <span class="qsl-index">QSL 001</span>
+              <span class="image-zoom">查看大图 <span aria-hidden="true">↗</span></span>
+            </button>
+            <figcaption>
+              <div>
+                <span class="qsl-kicker">BOEING 787 / JINING</span>
+                <h3>云端之上</h3>
+              </div>
+              <p>把一次抬头遇见的飞机，做成一张寄往频率另一端的卡片。CQ 24 · ITU 44。</p>
+            </figcaption>
+          </figure>
+
+          <figure class="qsl-item qsl-item--narrow" data-reveal>
+            <button class="qsl-image" type="button" data-lightbox="assets/qsl-sunset.webp" data-lightbox-alt="BA4KWH QSL 卡片草稿，黄昏时分的天际与建筑，地名留白" data-lightbox-caption="QSL 002 · SUNSET · QTH DRAFT · 2026" aria-haspopup="dialog">
+              <img src="assets/qsl-sunset.webp" alt="BA4KWH QSL 卡片草稿，黄昏时分的天际与建筑，地名留白" width="1600" height="1081" loading="lazy" decoding="async">
+              <span class="qsl-index">QSL 002</span>
+              <span class="image-zoom">查看大图 <span aria-hidden="true">↗</span></span>
+            </button>
+            <figcaption>
+              <div>
+                <span class="qsl-kicker">SUNSET / QTH DRAFT</span>
+                <h3>黄昏守听</h3>
+              </div>
+              <p>一张还没填上地名的 QSL 草稿。日落时分，底噪慢慢升起，把日常的一刻寄给远方的友台。</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="qsl-note" data-reveal>
+          <p>每一张 QSL，都是电波两端的物证。</p>
+          <span>PHOTOGRAPHY / CARD DESIGN / BA4KWH</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-top" data-reveal>
+          <p class="section-kicker"><span>05</span> QSL &amp; CONTACT</p>
+          <span class="contact-status"><span class="status-dot" aria-hidden="true"></span>QSL WELCOME · BUREAU / DIRECT</span>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-heading" data-reveal>
+            <h2 id="contact-title">频率上见<span>。</span></h2>
+            <p>如果你在电波里遇见 BA4KWH，<br>欢迎交换 QSL 卡片，或者只是来一句 73。</p>
+          </div>
+
+          <div class="contact-card" data-reveal>
+            <div class="contact-card-top">
+              <span>DIRECT / BUREAU</span>
+              <span class="contact-card-led"><i aria-hidden="true"></i>QRV</span>
+            </div>
+            <div class="contact-call">BA4KWH</div>
+            <p class="contact-card-copy">
+              卡片可通过 Bureau 或 Direct 寄送；也可以直接写信给我。
+            </p>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="https://www.qrz.com/db/BA4KWH" target="_blank" rel="noopener noreferrer">
+                <span>QRZ 查看 BA4KWH</span>
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 12 12 4M5 4h7v7"/>
+                </svg>
+              </a>
+              <button class="btn btn-outline-light" type="button" data-copy="BA4KWH">
+                <span>复制呼号</span>
+              </button>
+            </div>
+            <a class="contact-mail" href="mailto:ba4kwh@163.com">
+              <span class="contact-mail-label">EMAIL</span>
+              <span class="contact-mail-address">ba4kwh@163.com</span>
+            </a>
+            <div class="contact-card-foot">
+              <span>QTH 山东 · 济宁</span>
+              <span>GRID OM85HJ</span>
+              <span>73</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-bottom" data-reveal>
+          <div><span>OPERATOR</span><p>王景堃 / BA4KWH</p></div>
+          <div><span>LOCATION</span><p>山东济宁 · <span class="local-time">--:--</span></p></div>
+          <div><span>QSL</span><p>Bureau / Direct</p></div>
+        </div>
+
+        <span class="contact-73" aria-hidden="true">73</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 BA4KWH · 王景堃</p>
+      <p class="footer-center">BA4KWH.CO · A PERSONAL RADIO LOG</p>
+      <div class="footer-right">
+        <span>LOCAL TIME <span class="local-time">--:--</span></span>
+        <a href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-shell">
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="关闭大图">关闭 <span aria-hidden="true">×</span></button>
+      <img id="lightbox-img" src="assets/qsl-787.webp" alt="放大的 QSL 卡片">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>

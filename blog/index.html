@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>电波日志 · Journal — BA4KWH</title>
+  <meta name="description" content="BA4KWH 的电波日志：短波、SSTV、QSL 卡片与桌面台站的记录。来自山东济宁。">
+  <meta name="author" content="王景堃 BA4KWH">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0a131b" id="theme-color">
+  <link rel="canonical" href="https://ba4kwh.co/blog/">
+  <link rel="alternate" type="application/rss+xml" title="BA4KWH 电波日志" href="feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ba4kwh.co/blog/">
+  <meta property="og:site_name" content="BA4KWH">
+  <meta property="og:title" content="电波日志 — BA4KWH">
+  <meta property="og:description" content="短波、SSTV、QSL 卡片与桌面台站的记录。">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://ba4kwh.co/assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="电波日志 — BA4KWH">
+  <meta name="twitter:description" content="短波、SSTV、QSL 卡片与桌面台站的记录。">
+  <meta name="twitter:image" content="https://ba4kwh.co/assets/og-cover.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      var theme = 'light';
+      try {
+        var saved = localStorage.getItem('ba4kwh-theme');
+        if (saved === 'dark' || saved === 'light') {
+          theme = saved;
+        } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      } catch (error) {}
+      var forced = new URLSearchParams(window.location.search).get('theme');
+      if (forced === 'dark' || forced === 'light') theme = forced;
+      root.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "BA4KWH 电波日志",
+      "url": "https://ba4kwh.co/blog/",
+      "description": "短波、SSTV、QSL 卡片与桌面台站的记录。",
+      "inLanguage": "zh-CN",
+      "author": {
+        "@type": "Person",
+        "name": "王景堃",
+        "alternateName": "BA4KWH",
+        "url": "https://ba4kwh.co/"
+      }
+    }
+  </script>
+</head>
+<body class="blog-page">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../" aria-label="BA4KWH — 回到首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="1.7" fill="currentColor"/>
+            <path d="M8.2 8.2a5.4 5.4 0 0 0 0 7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-wordmark">BA4KWH<span class="brand-sub">王景堃 · 山东济宁</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="../#about">关于</a>
+        <a href="../#station">台站</a>
+        <a href="../#ariss">太空</a>
+        <a href="../log/">通联</a>
+        <a href="../#qsl">QSL</a>
+        <a href="./" class="is-active">博客</a>
+        <a href="../#contact">联系</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="切换到深色模式" title="切换到深色模式">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <a class="header-cta" href="../#contact">
+          <span>交换 QSL</span>
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 12 12 4M5 4h7v7"/>
+          </svg>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="打开菜单">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav aria-label="移动端导航">
+      <a href="../#about"><span>01</span>关于<em>Operator</em></a>
+      <a href="../#station"><span>02</span>台站<em>Station</em></a>
+      <a href="../#ariss"><span>03</span>太空<em>From Space</em></a>
+      <a href="../log/"><span>04</span>通联<em>Logbook</em></a>
+      <a href="../#qsl"><span>05</span>QSL<em>Gallery</em></a>
+      <a href="./" class="is-active"><span>06</span>博客<em>Journal</em></a>
+      <a href="../#contact"><span>07</span>联系<em>Contact</em></a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <p>BA4KWH · 山东济宁</p>
+      <p>GRID OM85HJ · <span class="local-time">--:--</span></p>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="blog-hero" aria-labelledby="blog-title">
+      <div class="container">
+        <p class="blog-kicker"><span>JOURNAL</span> 电波日志</p>
+        <h1 id="blog-title">台站上发生的事，<br>写在这里。</h1>
+        <p class="blog-hero-lead">
+          短波、SSTV、QSL 卡片，和书桌一角的那套设备。不定期更新，写一点算一点。
+        </p>
+        <div class="blog-hero-meta">
+          <span>BA4KWH · 山东济宁</span>
+          <span>GRID OM85HJ</span>
+          <span>1 ENTRY / 2026.12.04</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="blog-list-section" aria-labelledby="archive-title">
+      <div class="container">
+        <div class="blog-list-head" data-reveal>
+          <p class="section-kicker" id="archive-title"><span>01</span> ARCHIVE</p>
+          <span class="blog-count">共 1 篇</span>
+        </div>
+
+        <ol class="post-list">
+          <li class="post-item" data-reveal>
+            <a class="post-link" href="desk-station/">
+              <time class="post-date" datetime="2026-10-25">2026.10.25</time>
+              <div class="post-main">
+                <span class="post-tags">STATION / 台站</span>
+                <h2>把台站搬上书桌</h2>
+                <span class="post-excerpt">一台 KT-8900D、一台 TM-471A、一支 UV-5R，和一只从旧电脑上拆下来的电源。</span>
+              </div>
+              <span class="post-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 BA4KWH · 王景堃</p>
+      <p class="footer-center">BA4KWH.CO · A PERSONAL RADIO LOG</p>
+      <div class="footer-right">
+        <span>LOCAL TIME <span class="local-time">--:--</span></span>
+        <a href="../#top">回到首页 <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/main.js"></script>
+</body>
+</html>

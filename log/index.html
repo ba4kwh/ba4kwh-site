@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>通联日志 · Logbook — BA4KWH</title>
+  <meta name="description" content="BA4KWH 的通联日志：2026 年 7—10 月，UV-5R 与 70cm 频段上的 20 次 FM 通联记录。">
+  <meta name="author" content="王景堃 BA4KWH">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0a131b" id="theme-color">
+  <link rel="canonical" href="https://ba4kwh.co/log/">
+  <link rel="alternate" type="application/rss+xml" title="BA4KWH 电波日志" href="../blog/feed.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ba4kwh.co/log/">
+  <meta property="og:site_name" content="BA4KWH">
+  <meta property="og:title" content="通联日志 — BA4KWH">
+  <meta property="og:description" content="2026 年 7—10 月，UV-5R 与 70cm 频段上的 20 次 FM 通联记录。">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://ba4kwh.co/assets/log-2026-p1.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="通联日志 — BA4KWH">
+  <meta name="twitter:description" content="2026 年 7—10 月，UV-5R 与 70cm 频段上的 20 次 FM 通联记录。">
+  <meta name="twitter:image" content="https://ba4kwh.co/assets/log-2026-p1.webp">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      var theme = 'light';
+      try {
+        var saved = localStorage.getItem('ba4kwh-theme');
+        if (saved === 'dark' || saved === 'light') {
+          theme = saved;
+        } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          theme = 'dark';
+        }
+      } catch (error) {}
+      var forced = new URLSearchParams(window.location.search).get('theme');
+      if (forced === 'dark' || forced === 'light') theme = forced;
+      root.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "BA4KWH 通联日志",
+      "url": "https://ba4kwh.co/log/",
+      "description": "2026 年 7—10 月，UV-5R 与 70cm 频段上的 20 次 FM 通联记录。",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "BA4KWH",
+        "url": "https://ba4kwh.co/"
+      }
+    }
+  </script>
+</head>
+<body class="blog-page log-page">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../" aria-label="BA4KWH — 回到首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="1.7" fill="currentColor"/>
+            <path d="M8.2 8.2a5.4 5.4 0 0 0 0 7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-wordmark">BA4KWH<span class="brand-sub">王景堃 · 山东济宁</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="../#about">关于</a>
+        <a href="../#station">台站</a>
+        <a href="../#ariss">太空</a>
+        <a href="./" class="is-active">通联</a>
+        <a href="../#qsl">QSL</a>
+        <a href="../blog/">博客</a>
+        <a href="../#contact">联系</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="切换到深色模式" title="切换到深色模式">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <a class="header-cta" href="../#contact">
+          <span>交换 QSL</span>
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 12 12 4M5 4h7v7"/>
+          </svg>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="打开菜单">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav aria-label="移动端导航">
+      <a href="../#about"><span>01</span>关于<em>Operator</em></a>
+      <a href="../#station"><span>02</span>台站<em>Station</em></a>
+      <a href="../#ariss"><span>03</span>太空<em>From Space</em></a>
+      <a href="./" class="is-active"><span>04</span>通联<em>Logbook</em></a>
+      <a href="../#qsl"><span>05</span>QSL<em>Gallery</em></a>
+      <a href="../blog/"><span>06</span>博客<em>Journal</em></a>
+      <a href="../#contact"><span>07</span>联系<em>Contact</em></a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <p>BA4KWH · 山东济宁</p>
+      <p>GRID OM85HJ · <span class="local-time">--:--</span></p>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="blog-hero log-hero" aria-labelledby="log-title">
+      <div class="container">
+        <p class="blog-kicker"><span>LOGBOOK</span> 通联日志</p>
+        <h1 id="log-title">每一次通联，<br>都留一行。</h1>
+        <p class="blog-hero-lead">
+          2026 年 7 月到 10 月，UV-5R 和一根原装天线，在 438 / 439 MHz 上留下的 20 条 FM 通联。
+        </p>
+        <div class="blog-hero-meta">
+          <span>RIG · UV-5R</span>
+          <span>ANT · 原装 / 八木</span>
+          <span>20 QSO</span>
+          <span>2026.07 — 10</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="log-section" aria-labelledby="log-data-title">
+      <div class="container">
+        <ul class="log-stats" data-reveal aria-label="通联统计">
+          <li><span>QSO</span><strong>20</strong></li>
+          <li><span>PAGES</span><strong>2</strong></li>
+          <li><span>BAND</span><strong>70CM</strong></li>
+          <li><span>MODE</span><strong>FM</strong></li>
+        </ul>
+
+        <div class="log-block" data-reveal>
+          <div class="log-block-head">
+            <h2 class="log-page-tag" id="log-data-title">PAGE 01</h2>
+            <span class="log-range">2026.07.30 — 2026.10.10 · 10 条</span>
+          </div>
+          <div class="log-table-wrap">
+            <table class="log-table" aria-label="PAGE 01 通联记录，2026.07.30 至 2026.10.10">
+              <thead>
+                <tr><th scope="col">时间</th><th scope="col">呼号</th><th scope="col">频率</th><th scope="col">模式</th><th scope="col">RST</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>21:12</td><td>BA4KZG</td><td>438.500</td><td>FM</td><td>59 / 59</td></tr>
+                <tr><td>3:45</td><td>BA4LGD</td><td>439.875</td><td>FM</td><td>49 / 49</td></tr>
+                <tr><td>12:58</td><td>BA4KZG</td><td>439.875</td><td>FM</td><td>49 / 49</td></tr>
+                <tr><td>17:28</td><td>BA4LGD</td><td>439.875</td><td>FM</td><td>59 / 59</td></tr>
+                <tr><td>21:45</td><td>BA4LGW</td><td>439.875</td><td>FM</td><td>59 / 59</td></tr>
+                <tr><td>18:30</td><td>BA4KZG</td><td>439.875</td><td>FM</td><td>49 / 49</td></tr>
+                <tr><td>22:10</td><td>BA4LGW</td><td>439.875</td><td>FM</td><td>49 / 59</td></tr>
+                <tr><td>16:47</td><td>BA4KZG</td><td>439.875</td><td>FM</td><td>59 / 59</td></tr>
+                <tr><td>18:35</td><td>BA4LIP</td><td>439.110</td><td>FM</td><td>59 / 59</td></tr>
+                <tr><td>19:00</td><td>BG4OPW</td><td>439.110</td><td>FM</td><td>59 / 59</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="log-block" data-reveal>
+          <div class="log-block-head">
+            <h2 class="log-page-tag">PAGE 02</h2>
+            <span class="log-range">2026.10.10 — 2026.10.12 · 10 条</span>
+          </div>
+          <div class="log-table-wrap">
+            <table class="log-table" aria-label="PAGE 02 通联记录，2026.10.10 至 2026.10.12">
+              <thead>
+                <tr><th scope="col">时间</th><th scope="col">呼号</th><th scope="col">频率</th><th scope="col">模式</th><th scope="col">RST</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>19:20</td><td>BG4TBI</td><td>439.110</td><td>FM</td><td>49 / 49</td></tr>
+                <tr><td>8:16</td><td>BI4KRZ</td><td>439.110</td><td>FM</td><td>59 / 59</td></tr>
+                <tr><td>9:40</td><td>BI4KZG</td><td>439.110</td><td>FM</td><td>59 / 59</td></tr>
+                <tr><td>10:15</td><td>BG4LVL</td><td>439.110</td><td>FM</td><td>49 / 49</td></tr>
+                <tr><td>9:00</td><td>BI4LPT</td><td>439.110</td><td>FM</td><td>59 / 59</td></tr>
+                <tr><td>14:40</td><td>BA4LRP</td><td>439.110</td><td>FM</td><td>59 / 59</td></tr>
+                <tr><td>18:00</td><td>BG4IEC</td><td>439.110</td><td>FM</td><td>59 / 59</td></tr>
+                <tr><td>8:50</td><td>BA4LRQ</td><td>439.110</td><td>FM</td><td>59 / 59</td></tr>
+                <tr><td>9:25</td><td>BI4KOT</td><td>438.500</td><td>FM</td><td>59 / 59</td></tr>
+                <tr><td>6:47</td><td>BA4JQB</td><td>439.110</td><td>FM</td><td>59 / 59</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="log-originals" data-reveal>
+          <p class="section-kicker"><span>02</span> ORIGINAL PAGES</p>
+          <p class="log-originals-lead">手写原页，按日志顺序拍摄。</p>
+        </div>
+
+        <div class="log-photos">
+          <figure class="log-photo-item" data-reveal>
+            <button class="log-photo" type="button" data-lightbox="../assets/log-2026-p1.webp" data-lightbox-alt="BA4KWH 通联日志第 01 页，2026.07.30 至 2026.10.10，手写记录" data-lightbox-caption="LOGBOOK PAGE 01 · 2026.07.30 — 2026.10.10" aria-haspopup="dialog">
+              <img src="../assets/log-2026-p1.webp" alt="BA4KWH 通联日志第 01 页，2026.07.30 至 2026.10.10，手写记录" width="1600" height="1199" loading="lazy" decoding="async">
+              <span class="image-zoom">查看原页 <span aria-hidden="true">↗</span></span>
+            </button>
+            <figcaption>PAGE 01 · 2026.07.30 — 2026.10.10 · UV-5R · 原装 / 八木</figcaption>
+          </figure>
+
+          <figure class="log-photo-item" data-reveal>
+            <button class="log-photo" type="button" data-lightbox="../assets/log-2026-p2.webp" data-lightbox-alt="BA4KWH 通联日志第 02 页，2026.10.10 至 2026.10.12，手写记录" data-lightbox-caption="LOGBOOK PAGE 02 · 2026.10.10 — 2026.10.12" aria-haspopup="dialog">
+              <img src="../assets/log-2026-p2.webp" alt="BA4KWH 通联日志第 02 页，2026.10.10 至 2026.10.12，手写记录" width="1600" height="1196" loading="lazy" decoding="async">
+              <span class="image-zoom">查看原页 <span aria-hidden="true">↗</span></span>
+            </button>
+            <figcaption>PAGE 02 · 2026.10.10 — 2026.10.12 · UV-5R · 原装</figcaption>
+          </figure>
+        </div>
+
+        <p class="log-note">
+          以上按纸质日志原页录入，未作取舍。日志中的 UTC 框未勾选，时间按原页记录；呼号与信号报告以手写为准。
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 BA4KWH · 王景堃</p>
+      <p class="footer-center">BA4KWH.CO · A PERSONAL RADIO LOG</p>
+      <div class="footer-right">
+        <span>LOCAL TIME <span class="local-time">--:--</span></span>
+        <a href="../#top">回到首页 <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/main.js"></script>
+</body>
+</html>

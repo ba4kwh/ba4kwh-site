@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>BA4KWH 电波日志</title>
+    <link>https://ba4kwh.co/blog/</link>
+    <description>短波、SSTV、QSL 卡片与桌面台站的记录。来自山东济宁。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 04 Dec 2026 10:30:00 +0800</lastBuildDate>
+    <atom:link href="https://ba4kwh.co/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>把台站搬上书桌</title>
+      <link>https://ba4kwh.co/blog/desk-station/</link>
+      <guid isPermaLink="true">https://ba4kwh.co/blog/desk-station/</guid>
+      <pubDate>Sun, 25 Oct 2026 16:36:00 +0800</pubDate>
+      <category>STATION</category>
+      <description>一台 KT-8900D、一台 TM-471A、一支 UV-5R，和一只从旧电脑上拆下来的电源。</description>
+    </item>
+  </channel>
+</rss>
